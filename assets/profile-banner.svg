@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Mahboob Hussain</title>
+<desc id="desc">Building practical AI tools and workflows for philanthropy, fundraising and communications.</desc>
+<rect width="1200" height="360" fill="#F8FAFF"/>
+<g transform="rotate(-13 555 121)"><circle cx="555" cy="121" r="31" fill="#B8A9F0" opacity="0.7"/><g transform="translate(538 104) scale(1.42)" fill="none" stroke="#4A5654" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" />
+  <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14" />
+  <path d="M8 6v8" />
+</g></g>
+<g transform="rotate(11 639 124)"><rect x="608" y="93" width="62" height="62" fill="#6FA3F7" opacity="0.38"/><g transform="translate(622 107) scale(1.42)" fill="none" stroke="#667372" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+</g></g>
+<g transform="rotate(-9 597 78)"><rect x="566" y="47" width="62" height="62" fill="#2EC4B6" opacity="0.86"/><g transform="translate(580 61) scale(1.42)" fill="none" stroke="#304946" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" />
+  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+</g></g>
+<text x="600" y="226" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="68" font-weight="500" fill="#151B19">MAHBOOB HUSSAIN</text>
+<text x="600" y="278" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" fill="#333E3A">Building practical AI tools and workflows</text>
+<text x="600" y="312" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="24" fill="#59625E">for philanthropy, fundraising and communications.</text>
+</svg>
